@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "Zestly",
+    "slug": "zestly",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.zestly"
+    },
+    "android": {
+      "package": "com.zestly",
+      "adaptiveIcon": {
+        "backgroundColor": "#E8742A",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-secure-store",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Zestly lets you pick dish photos from your gallery to attach to saved recipes.",
+          "cameraPermission": "Zestly uses your camera so you can take a photo of the dish you cooked."
+        }
+      ],
+      "expo-font",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#FFF8F0",
+          "dark": {
+            "image": "./assets/splash-icon.png",
+            "backgroundColor": "#15181C"
+          }
+        }
+      ]
+    ]
+  }
+}
