@@ -1,0 +1,32 @@
+import type { ImageSourcePropType } from 'react-native';
+
+const LOCAL_MEAL_IMAGES: Record<string, ImageSourcePropType> = {
+  'local:kottu.jpg': require('../../../assets/meals/kottu.jpg'),
+  'local:kiribath.jpg': require('../../../assets/meals/kiribath.jpg'),
+  'local:hoppers.jpg': require('../../../assets/meals/hoppers.jpg'),
+  'local:watalappan.jpg': require('../../../assets/meals/watalappan.jpg'),
+  'local:pol_sambol.jpg': require('../../../assets/meals/pol_sambol.jpg'),
+  'local:rice_curry.jpg': require('../../../assets/meals/rice_curry.jpg'),
+  'local:string_hoppers.jpg': require('../../../assets/meals/string_hoppers.jpg'),
+  'local:kokis.jpg': require('../../../assets/meals/kokis.jpg'),
+  'local:chicken_curry.jpg': require('../../../assets/meals/chicken_curry.jpg'),
+  'local:lamprais.jpg': require('../../../assets/meals/lamprais.jpg'),
+  'local:dhal_curry.jpg': require('../../../assets/meals/dhal_curry.jpg'),
+  'local:fish_curry.jpg': require('../../../assets/meals/fish_curry.jpg'),
+  'local:prawn_curry.jpg': require('../../../assets/meals/prawn_curry.jpg'),
+  'local:roti.jpg': require('../../../assets/meals/roti.jpg'),
+  'local:kevum.jpg': require('../../../assets/meals/kevum.jpg'),
+  'local:kalu_dodol.jpg': require('../../../assets/meals/kalu_dodol.jpg'),
+  'local:aluwa.jpg': require('../../../assets/meals/aluwa.jpg'),
+  'local:kiri_toffee.jpg': require('../../../assets/meals/kiri_toffee.jpg'),
+  'local:bibikkan.jpg': require('../../../assets/meals/bibikkan.jpg'),
+};
+
+/** Resolves either a bundled Sri Lankan dish asset key or an HTTPS URL into an Image source. */
+export function resolveMealImageSource(thumbnail: string): ImageSourcePropType {
+  const localAsset = LOCAL_MEAL_IMAGES[thumbnail];
+  if (localAsset) {
+    return localAsset;
+  }
+  return { uri: thumbnail };
+}
