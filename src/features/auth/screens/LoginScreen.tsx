@@ -103,7 +103,7 @@ export function LoginScreen({ navigation, route }: Props) {
               <TextField
                 testID="login-username"
                 label="Username"
-                placeholder="Enter Your Name"
+                placeholder="Enter Your Username"
                 autoCapitalize="none"
                 autoCorrect={false}
                 value={value}

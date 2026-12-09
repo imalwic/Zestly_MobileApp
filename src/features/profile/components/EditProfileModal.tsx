@@ -149,7 +149,7 @@ export function EditProfileModal({ visible, onClose }: EditProfileModalProps) {
                 <TextField
                   testID="edit-first-name"
                   label="First name"
-                  placeholder="Emily"
+                  placeholder="Enter first name"
                   value={value}
                   onChangeText={onChange}
                   onBlur={onBlur}
@@ -166,7 +166,7 @@ export function EditProfileModal({ visible, onClose }: EditProfileModalProps) {
                 <TextField
                   testID="edit-last-name"
                   label="Last name"
-                  placeholder="Johnson"
+                  placeholder="Enter last name"
                   value={value}
                   onChangeText={onChange}
                   onBlur={onBlur}
@@ -183,7 +183,7 @@ export function EditProfileModal({ visible, onClose }: EditProfileModalProps) {
                 <TextField
                   testID="edit-email"
                   label="Email"
-                  placeholder="emily@example.com"
+                  placeholder="Enter email"
                   keyboardType="email-address"
                   autoCapitalize="none"
                   autoCorrect={false}
