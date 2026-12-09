@@ -1,6 +1,10 @@
 import { useCallback } from 'react';
 import { useAppDispatch, useAppSelector } from '../../../app/hooks';
-import { clearAuthToken, getAuthToken } from '../../../shared/services/keychain';
+import {
+  clearAuthToken,
+  getAuthToken,
+  getLocalSessionUser,
+} from '../../../shared/services/keychain';
 import { mealApi } from '../../recipes/api/mealApi';
 import { authApi } from '../api/authApi';
 import { setChecking, setSignedIn, setSignedOut } from '../authSlice';
@@ -15,6 +19,17 @@ export function useAuthSession() {
     dispatch(setChecking());
     const token = await getAuthToken();
     if (!token) {
+      dispatch(setSignedOut());
+      return;
+    }
+
+    if (token.startsWith('local-session-')) {
+      const localUser = await getLocalSessionUser();
+      if (localUser) {
+        dispatch(setSignedIn(localUser));
+        return;
+      }
+      await clearAuthToken();
       dispatch(setSignedOut());
       return;
     }

@@ -2,7 +2,11 @@ import { zodResolver } from '@hookform/resolvers/zod';
 import { useState } from 'react';
 import { useForm } from 'react-hook-form';
 import { useAppDispatch } from '../../../app/hooks';
-import { saveAuthToken } from '../../../shared/services/keychain';
+import {
+  findRegisteredAccount,
+  saveAuthToken,
+  saveLocalSessionUser,
+} from '../../../shared/services/keychain';
 import { useLoginMutation } from '../api/authApi';
 import { setSignedIn } from '../authSlice';
 import { loginSchema, type LoginFormValues } from '../schemas';
@@ -53,6 +57,16 @@ export function useLoginForm() {
         }),
       );
     } catch (error) {
+      const registeredUser = await findRegisteredAccount(
+        values.username,
+        values.password,
+      );
+      if (registeredUser) {
+        await saveAuthToken(`local-session-${registeredUser.id}`);
+        await saveLocalSessionUser(registeredUser);
+        dispatch(setSignedIn(registeredUser));
+        return;
+      }
       setServerError(getLoginErrorMessage(error));
     }
   });

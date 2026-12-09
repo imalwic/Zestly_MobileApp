@@ -1,6 +1,7 @@
 import { zodResolver } from '@hookform/resolvers/zod';
 import { useState } from 'react';
 import { useForm } from 'react-hook-form';
+import { saveRegisteredAccount } from '../../../shared/services/keychain';
 import { useRegisterMutation } from '../api/authApi';
 import { registerSchema, type RegisterFormValues } from '../schemas';
 
@@ -27,12 +28,21 @@ export function useRegisterForm({ onSuccess }: UseRegisterFormOptions) {
   const onSubmit = form.handleSubmit(async (values) => {
     setServerError(null);
     try {
-      await registerMutation({
+      const created = await registerMutation({
         fullName: values.fullName,
         username: values.username,
         email: values.email,
         password: values.password,
       }).unwrap();
+
+      await saveRegisteredAccount({
+        id: created.id ?? 1001,
+        username: values.username,
+        firstName: created.firstName,
+        lastName: created.lastName,
+        email: values.email,
+        password: values.password,
+      });
 
       onSuccess('Account created successfully. Please log in to continue.');
     } catch {
