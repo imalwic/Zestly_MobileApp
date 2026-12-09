@@ -103,7 +103,7 @@ export function LoginScreen({ navigation, route }: Props) {
               <TextField
                 testID="login-username"
                 label="Username"
-                placeholder="emilys"
+                placeholder="Enter Your Name"
                 autoCapitalize="none"
                 autoCorrect={false}
                 value={value}
@@ -156,16 +156,6 @@ export function LoginScreen({ navigation, route }: Props) {
               New here? Create an account
             </Text>
           </Pressable>
-
-          <Text
-            style={[
-              typography.caption,
-              styles.demoHint,
-              { color: colors.muted, marginTop: spacing.sm },
-            ]}
-          >
-            Demo user: emilys / emilyspass
-          </Text>
         </ScrollView>
       </KeyboardAvoidingView>
     </SafeAreaView>
@@ -196,8 +186,5 @@ const styles = StyleSheet.create({
     minHeight: 48,
     alignItems: 'center',
     justifyContent: 'center',
-  },
-  demoHint: {
-    textAlign: 'center',
   },
 });

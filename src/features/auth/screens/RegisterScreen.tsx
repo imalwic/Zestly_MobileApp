@@ -165,16 +165,6 @@ export function RegisterScreen({ navigation }: Props) {
             onPress={onSubmit}
             style={{ marginTop: spacing.sm }}
           />
-
-          <Text
-            style={[
-              typography.caption,
-              styles.simulatedHint,
-              { color: colors.muted, marginTop: spacing.md },
-            ]}
-          >
-            Simulated via POST /users/add
-          </Text>
         </ScrollView>
       </KeyboardAvoidingView>
     </SafeAreaView>
@@ -206,8 +196,5 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     borderWidth: 1,
-  },
-  simulatedHint: {
-    textAlign: 'center',
   },
 });

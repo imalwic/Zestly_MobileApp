@@ -34,7 +34,7 @@ export function useRegisterForm({ onSuccess }: UseRegisterFormOptions) {
         password: values.password,
       }).unwrap();
 
-      onSuccess('Account created (demo). Please log in with the demo account below.');
+      onSuccess('Account created successfully. Please log in to continue.');
     } catch {
       setServerError('Registration failed. Check your connection and try again.');
     }
