@@ -4,7 +4,7 @@
 
 Built for **IN3210 Mobile Applications Development — Assignment 2: Build Your Own Discovery App** (Index: `234190`, evolved from the initial CookNote proposal).
 
-- **Domain (last digit `0`)**: Food & Recipes — 100% authentic Sri Lankan dishes & desserts (`Rice & Curry`, `Kottu & Roti`, `Hoppers & Breakfast`, `Desserts & Sweets`)
+- **Domain (last digit `0`)**: Food & Recipes — authentic Sri Lankan dishes & Sri Lankan desserts (`Rice & Curry`, `Kottu & Roti`, `Hoppers & Breakfast`, `Desserts & Sweets`) plus a `Chinese` favourites category
 - **Twist (second-last digit `9`)**: Personal notes & dish photos (camera or gallery) attached to any favourite recipe, persisted across restarts, editable/removable, with full permission handling (granted, denied, blocked, unavailable)
 - **Bonus (+5)**: Dark mode toggle in Profile, remembered across restarts
 - **Authentication**: [DummyJSON](https://dummyjson.com/docs/auth) (`POST /auth/login`, `GET /auth/me`, simulated `POST /users/add`)
@@ -15,7 +15,7 @@ Built for **IN3210 Mobile Applications Development — Assignment 2: Build Your 
 
 ## API Choice & Sri Lankan Recipes Justification
 
-As allowed by the assignment (*"You may use a different free API in the same domain if you justify it in your README"*), **Zestly** focuses exclusively on authentic **Sri Lankan cuisine & Sri Lankan desserts** (such as *Chicken Kottu Roti*, *Kiribath & Lunumiris*, *Egg Hoppers*, *Fish Ambul Thiyal*, *Pol Sambol*, *Watalappan*, *Kalu Dodol*, *Konda Kevum*, *Aluwa*, *Kiri Toffee*, *Bibikkan*, and *Kokis*).
+As allowed by the assignment (*"You may use a different free API in the same domain if you justify it in your README"*), **Zestly** focuses on authentic **Sri Lankan cuisine & Sri Lankan desserts** (such as *Chicken Kottu Roti*, *Polos Curry*, *Wambatu Moju*, *Crab Curry*, *Devilled Chicken*, *Kiribath & Lunumiris*, *Pittu*, *Egg Hoppers*, *Watalappan*, *Kalu Dodol*, *Konda Kevum*, *Aluwa*, *Kiri Toffee*, *Bibikkan*, *Pani Pol Pancakes*, and *Kokis*) alongside a curated **Chinese** favourites category (*Chicken Fried Rice*, *Sweet and Sour Chicken*, *Beef and Broccoli Stir-Fry*, *Beef Lo Mein*, *Kung Po Prawns*, *Orange Chicken*, *Egg Drop Soup*, *Spring Rolls*).
 
 TheMealDB's free API (`filter.php?a=Sri Lankan` / `search.php?s=kottu`) currently returns `meals: null` for Sri Lankan dishes, so we provide a structured Sri Lankan JSON dataset in [`api/sri-lankan-recipes.json`](api/sri-lankan-recipes.json) (with bundled dish thumbnails in `assets/meals/`).
 
