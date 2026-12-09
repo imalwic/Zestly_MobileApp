@@ -20,6 +20,7 @@ const LOCAL_MEAL_IMAGES: Record<string, ImageSourcePropType> = {
   'local:aluwa.jpg': require('../../../assets/meals/aluwa.jpg'),
   'local:kiri_toffee.jpg': require('../../../assets/meals/kiri_toffee.jpg'),
   'local:bibikkan.jpg': require('../../../assets/meals/bibikkan.jpg'),
+  'local:pittu.jpg': require('../../../assets/meals/pittu.jpg'),
 };
 
 /** Resolves either a bundled Sri Lankan dish asset key or an HTTPS URL into an Image source. */
