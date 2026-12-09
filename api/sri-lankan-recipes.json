@@ -19,6 +19,11 @@
       "id": "sl-cat-desserts",
       "name": "Desserts & Sweets",
       "thumbnail": "local:watalappan.jpg"
+    },
+    {
+      "id": "cn-cat-chinese",
+      "name": "Chinese",
+      "thumbnail": "https://www.themealdb.com/images/media/meals/wuyd2h1765655837.jpg"
     }
   ],
   "meals": [
@@ -261,6 +266,172 @@
       "instructions": "Cook samba rice in spiced meat stock infused with cardamom, cloves, and ghee. Wilt banana leaves over an open flame so they fold without tearing. Place a generous portion of stock rice in the centre, arrange meat curry, brinjal moju, ash plantain, seeni sambol, cutlet, and boiled egg around it, wrap tightly into a parcel, and bake at 180C for 20 minutes."
     },
     {
+      "id": "sl-polos-curry",
+      "name": "Polos Curry (Young Jackfruit Curry)",
+      "thumbnail": "local:rice_curry.jpg",
+      "category": "Rice & Curry",
+      "area": "Sri Lankan",
+      "ingredients": [
+        {
+          "name": "Tender Young Jackfruit (Polos, cubed)",
+          "measure": "600 g"
+        },
+        {
+          "name": "Dark Roasted Sri Lankan Curry Powder",
+          "measure": "3 tbsp"
+        },
+        {
+          "name": "Thick & Thin Coconut Milk",
+          "measure": "1 cup each"
+        },
+        {
+          "name": "Goraka Pieces",
+          "measure": "3-4 pieces"
+        },
+        {
+          "name": "Curry Leaves, Pandan & Cinnamon",
+          "measure": "2 sprigs + 1 stick"
+        },
+        {
+          "name": "Garlic, Ginger & Shallots",
+          "measure": "1/4 cup"
+        }
+      ],
+      "instructions": "Rub polos chunks with roasted curry powder, turmeric, chilli powder, and salt. Layer curry leaves, pandan, cinnamon, goraka, garlic, and ginger in a clay pot and arrange the polos on top. Pour thin coconut milk and slow-simmer covered for 45 minutes until deeply tender, then add thick coconut milk and reduce into a rich dark gravy."
+    },
+    {
+      "id": "sl-wambatu-moju",
+      "name": "Wambatu Moju (Brinjal Pickle)",
+      "thumbnail": "https://www.themealdb.com/images/media/meals/c7lzrl1683208757.jpg",
+      "category": "Rice & Curry",
+      "area": "Sri Lankan",
+      "ingredients": [
+        {
+          "name": "Purple Eggplants (sliced strips)",
+          "measure": "500 g"
+        },
+        {
+          "name": "Shallots & Green Chillies (whole)",
+          "measure": "100 g + 4"
+        },
+        {
+          "name": "Coconut Vinegar",
+          "measure": "1/2 cup"
+        },
+        {
+          "name": "Sugar & Mustard Paste",
+          "measure": "2 tbsp + 1 tbsp"
+        },
+        {
+          "name": "Turmeric & Chilli Powder",
+          "measure": "1 tsp each"
+        },
+        {
+          "name": "Oil for Deep Frying",
+          "measure": "as needed"
+        }
+      ],
+      "instructions": "Toss eggplant strips in turmeric and salt, then deep-fry in batches until crisp golden brown and drain well. Lightly fry shallots, garlic, and green chillies. Simmer coconut vinegar with sugar, chilli powder, and mustard paste for 3 minutes, then fold in the fried brinjal and aromatics until glossy sweet-and-tangy."
+    },
+    {
+      "id": "sl-crab-curry",
+      "name": "Sri Lankan Crab Curry (Kakuluwo)",
+      "thumbnail": "https://www.themealdb.com/images/media/meals/rprcc51782774240.jpg",
+      "category": "Rice & Curry",
+      "area": "Sri Lankan",
+      "ingredients": [
+        {
+          "name": "Fresh Lagoon Crabs (cleaned & halved)",
+          "measure": "1 kg"
+        },
+        {
+          "name": "Drumstick Leaves (Murunga) & Curry Leaves",
+          "measure": "1 handful"
+        },
+        {
+          "name": "Roasted Curry Powder & Black Pepper",
+          "measure": "2 tbsp + 1 tbsp"
+        },
+        {
+          "name": "Thick Coconut Milk",
+          "measure": "1.5 cups"
+        },
+        {
+          "name": "Garlic, Ginger, Tomatoes & Red Onion",
+          "measure": "1/2 cup total"
+        },
+        {
+          "name": "Tamarind Juice & Lime",
+          "measure": "2 tbsp + 1 tbsp"
+        }
+      ],
+      "instructions": "Temper onions, garlic, ginger, curry leaves, and tomatoes in coconut oil. Add roasted curry powder, chilli powder, and cracked black pepper. Toss in crab pieces to coat with spices, add thin coconut milk and tamarind water, and simmer 12 minutes. Finish with thick coconut milk, drumstick leaves, and fresh lime juice."
+    },
+    {
+      "id": "sl-devilled-chicken",
+      "name": "Sri Lankan Devilled Chicken",
+      "thumbnail": "local:chicken_curry.jpg",
+      "category": "Rice & Curry",
+      "area": "Sri Lankan",
+      "ingredients": [
+        {
+          "name": "Boneless Chicken Strips (marinated & fried)",
+          "measure": "500 g"
+        },
+        {
+          "name": "Capsicum, Onions & Tomatoes (chunky)",
+          "measure": "1 each"
+        },
+        {
+          "name": "Tomato Sauce & Chilli Sauce",
+          "measure": "3 tbsp + 2 tbsp"
+        },
+        {
+          "name": "Soy Sauce & Crushed Red Chilli Flakes",
+          "measure": "1 tbsp + 1 tbsp"
+        },
+        {
+          "name": "Ginger-Garlic Paste & Curry Leaves",
+          "measure": "1 tbsp + 1 sprig"
+        }
+      ],
+      "instructions": "Marinate chicken strips in turmeric, chilli powder, soy sauce, and salt, then shallow-fry until crisp and golden. In a hot wok, stir-fry ginger-garlic, curry leaves, onion petals, capsicum, and tomato wedges on high flame. Add tomato sauce, chilli sauce, soy sauce, and chilli flakes, toss in the crispy chicken, and serve sizzling hot."
+    },
+    {
+      "id": "sl-biryani",
+      "name": "Sri Lankan Mutton Biryani",
+      "thumbnail": "https://www.themealdb.com/images/media/meals/xrttsx1487339558.jpg",
+      "category": "Rice & Curry",
+      "area": "Sri Lankan",
+      "ingredients": [
+        {
+          "name": "Basmati Rice (soaked)",
+          "measure": "2 cups"
+        },
+        {
+          "name": "Mutton Pieces (bone-in)",
+          "measure": "600 g"
+        },
+        {
+          "name": "Ghee, Cashews & Sultanas",
+          "measure": "3 tbsp + 1/4 cup"
+        },
+        {
+          "name": "Mint, Coriander, Rampe & Curry Leaves",
+          "measure": "1/2 cup"
+        },
+        {
+          "name": "Cardamom, Cloves, Cinnamon & Biryani Masala",
+          "measure": "2 tbsp total"
+        },
+        {
+          "name": "Curd (Yogurt) & Fried Onions",
+          "measure": "1/2 cup each"
+        }
+      ],
+      "instructions": "Slow-cook marinated mutton with curd, fried onions, ginger-garlic, mint, and warm spices until tender. Parboil basmati rice with whole cardamom, cloves, and pandan leaf. Layer rice over the rich mutton gravy, top with saffron milk, ghee-roasted cashews, and sultanas, seal tightly, and steam on low heat for 20 minutes."
+    },
+    {
       "id": "sl-kottu",
       "name": "Chicken Kottu Roti",
       "thumbnail": "local:kottu.jpg",
@@ -363,6 +534,66 @@
       "instructions": "Combine flour, grated coconut, chopped onion, green chillies, curry leaves, and salt in a bowl. Gradually add water to knead into a soft, non-sticky dough. Divide into balls, flatten into thick discs on an oiled surface, and dry-toast each roti on a hot tawa until golden brown spots appear on both sides. Serve hot with spicy lunumiris."
     },
     {
+      "id": "sl-veg-kottu",
+      "name": "Vegetable & Egg Kottu",
+      "thumbnail": "local:kottu.jpg",
+      "category": "Kottu & Roti",
+      "area": "Sri Lankan",
+      "ingredients": [
+        {
+          "name": "Godamba Roti (shredded strips)",
+          "measure": "4 flatbreads"
+        },
+        {
+          "name": "Carrots, Cabbage & Leeks (shredded)",
+          "measure": "2 cups mixed"
+        },
+        {
+          "name": "Eggs",
+          "measure": "2 large"
+        },
+        {
+          "name": "Vegetable or Dhal Curry Gravy",
+          "measure": "3/4 cup"
+        },
+        {
+          "name": "Garlic, Ginger, Curry Leaves & Soy Sauce",
+          "measure": "2 tbsp + 1 tbsp"
+        }
+      ],
+      "instructions": "Heat oil on a hot flat griddle and toss shredded cabbage, carrots, leeks, ginger, garlic, and curry leaves until crisp-tender. Push vegetables to the side, scramble eggs, add shredded roti, and pour in warm curry gravy and soy sauce. Chop and mix briskly until smoky and evenly coated."
+    },
+    {
+      "id": "sl-herb-roti",
+      "name": "Gotukola & Kurakkan Pol Roti",
+      "thumbnail": "local:roti.jpg",
+      "category": "Kottu & Roti",
+      "area": "Sri Lankan",
+      "ingredients": [
+        {
+          "name": "Finger Millet (Kurakkan) & Wheat Flour",
+          "measure": "1 cup each"
+        },
+        {
+          "name": "Freshly Grated Coconut",
+          "measure": "1.5 cups"
+        },
+        {
+          "name": "Finely Shredded Gotukola Leaves",
+          "measure": "1 cup"
+        },
+        {
+          "name": "Red Onions & Green Chillies",
+          "measure": "1/4 cup + 2 chillies"
+        },
+        {
+          "name": "Salt & Water",
+          "measure": "1 tsp + 1/2 cup"
+        }
+      ],
+      "instructions": "Mix kurakkan flour, wheat flour, grated coconut, finely sliced gotukola, red onions, green chillies, and salt. Add water slowly to form a soft dough, press into rounds on a greased banana leaf or board, and toast on a dry skillet until cooked through with lightly charred spots."
+    },
+    {
       "id": "sl-kiribath",
       "name": "Kiribath (Milk Rice) & Lunumiris",
       "thumbnail": "local:kiribath.jpg",
@@ -459,6 +690,62 @@
         }
       ],
       "instructions": "Mix flour and salt, then gradually stir in boiling water to form a smooth, pliable dough. Press the dough through a string hopper mould (indiappa wangediya) onto woven mats in neat nests and steam for 5 minutes. Serve warm with mild yellow coconut gravy (kiri hodi) and pol sambol."
+    },
+    {
+      "id": "sl-pittu",
+      "name": "Steamed Pittu & Coconut Milk",
+      "thumbnail": "local:pittu.jpg",
+      "category": "Hoppers & Breakfast",
+      "area": "Sri Lankan",
+      "ingredients": [
+        {
+          "name": "Roasted Red or White Rice Flour",
+          "measure": "2 cups"
+        },
+        {
+          "name": "Freshly Grated Coconut",
+          "measure": "1.5 cups"
+        },
+        {
+          "name": "Warm Salted Water",
+          "measure": "1/2 cup"
+        },
+        {
+          "name": "Thick Coconut Milk (to serve)",
+          "measure": "1 cup"
+        },
+        {
+          "name": "Lunumiris & Fish or Chicken Curry",
+          "measure": "to serve"
+        }
+      ],
+      "instructions": "Sprinkle salted water gradually over rice flour while rubbing between your fingertips to form damp crumbly granules. Gently fold in grated coconut without compacting. Layer into a pittu bamboo or steamer cylinder and steam for 10 minutes until aromatic steam rises from the top. Serve sliced with rich coconut milk and lunumiris."
+    },
+    {
+      "id": "sl-milk-hoppers",
+      "name": "Kiri Appa (Sweet Coconut Milk Hoppers)",
+      "thumbnail": "local:hoppers.jpg",
+      "category": "Hoppers & Breakfast",
+      "area": "Sri Lankan",
+      "ingredients": [
+        {
+          "name": "Fermented Hopper Batter",
+          "measure": "3 cups"
+        },
+        {
+          "name": "Thick Sweetened Coconut Milk",
+          "measure": "1 cup"
+        },
+        {
+          "name": "Sugar or Kithul Treacle",
+          "measure": "2 tbsp"
+        },
+        {
+          "name": "Pinch of Salt",
+          "measure": "1/4 tsp"
+        }
+      ],
+      "instructions": "Swirl a ladle of fermented hopper batter in a hot appachatti to form crisp lace edges. Immediately pour 2 tablespoons of thick sweetened coconut milk into the soft center, cover with a lid, and steam for 1-2 minutes until the milky center thickens into a luscious custard while edges remain golden crisp."
     },
     {
       "id": "sl-watalappan",
@@ -677,6 +964,294 @@
         }
       ],
       "instructions": "Whisk rice flour, egg, turmeric, salt, and thick coconut milk into a smooth, coating batter (thicker than crepe batter). Heat the brass kokis mould in hot oil, dip it three-quarters into the batter, and return it to the hot oil. Shake gently until the golden flower-shaped kokis releases and crisps up; drain on paper towels."
+    },
+    {
+      "id": "sl-pani-pol",
+      "name": "Pani Pol Pancakes (Sri Lankan Coconut Crepes)",
+      "thumbnail": "https://www.themealdb.com/images/media/meals/rwuyqx1511383174.jpg",
+      "category": "Desserts & Sweets",
+      "area": "Sri Lankan",
+      "ingredients": [
+        {
+          "name": "All-Purpose Flour & Egg",
+          "measure": "1.5 cups + 1 egg"
+        },
+        {
+          "name": "Thin Coconut Milk & Turmeric",
+          "measure": "2 cups + 1/4 tsp"
+        },
+        {
+          "name": "Freshly Grated Coconut (for filling)",
+          "measure": "2 cups"
+        },
+        {
+          "name": "Kithul Treacle or Jaggery",
+          "measure": "3/4 cup"
+        },
+        {
+          "name": "Cardamom & Cinnamon Pinch",
+          "measure": "1/2 tsp"
+        }
+      ],
+      "instructions": "Simmer kithul treacle and jaggery with grated coconut, cardamom, and cinnamon until moist and caramelized (pani pol). Whisk flour, egg, coconut milk, turmeric, and salt into a thin crepe batter. Cook thin yellow crepes in a lightly greased pan, spoon warm pani pol across each crepe, fold the sides, and roll tightly."
+    },
+    {
+      "id": "sl-curd-treacle",
+      "name": "Buffalo Curd & Kithul Treacle (Meekiri)",
+      "thumbnail": "local:watalappan.jpg",
+      "category": "Desserts & Sweets",
+      "area": "Sri Lankan",
+      "ingredients": [
+        {
+          "name": "Chilled Clay-Pot Buffalo Curd (Meekiri)",
+          "measure": "2 cups"
+        },
+        {
+          "name": "Pure Kithul Treacle (Kithul Pani)",
+          "measure": "4 tbsp"
+        },
+        {
+          "name": "Toasted Cashew Nuts (optional)",
+          "measure": "2 tbsp"
+        }
+      ],
+      "instructions": "Scoop thick, creamy chilled buffalo curd into serving bowls, keeping the rich top layer intact. Generously drizzle pure dark kithul treacle across the curd just before serving and finish with toasted cashews if desired."
+    },
+    {
+      "id": "cn-fried-rice",
+      "name": "Chicken Fried Rice",
+      "thumbnail": "https://www.themealdb.com/images/media/meals/wuyd2h1765655837.jpg",
+      "category": "Chinese",
+      "area": "Chinese",
+      "ingredients": [
+        {
+          "name": "Day-Old Cooked Basmati or Jasmine Rice",
+          "measure": "3 cups"
+        },
+        {
+          "name": "Diced Chicken Breast",
+          "measure": "250 g"
+        },
+        {
+          "name": "Eggs (lightly beaten)",
+          "measure": "2 large"
+        },
+        {
+          "name": "Carrots, Leeks, Spring Onions & Peas",
+          "measure": "1.5 cups"
+        },
+        {
+          "name": "Light Soy Sauce & Sesame Oil",
+          "measure": "2 tbsp + 1 tsp"
+        },
+        {
+          "name": "Garlic, Ginger & White Pepper",
+          "measure": "1 tbsp + 1/2 tsp"
+        }
+      ],
+      "instructions": "Sear seasoned diced chicken in a hot wok until golden and set aside. Stir-fry garlic, ginger, carrots, and leeks on high heat, push aside, and scramble eggs. Toss in cold rice, chicken, soy sauce, white pepper, and spring onions, stir-frying vigorously for 3 minutes until smoky, then drizzle sesame oil before serving."
+    },
+    {
+      "id": "cn-sweet-sour-chicken",
+      "name": "Sweet and Sour Chicken",
+      "thumbnail": "https://www.themealdb.com/images/media/meals/arzs741766434335.jpg",
+      "category": "Chinese",
+      "area": "Chinese",
+      "ingredients": [
+        {
+          "name": "Chicken Thigh Cubes",
+          "measure": "500 g"
+        },
+        {
+          "name": "Cornstarch & Egg White (for batter)",
+          "measure": "1/2 cup + 1"
+        },
+        {
+          "name": "Bell Peppers, Onion & Pineapple Chunks",
+          "measure": "1 cup each"
+        },
+        {
+          "name": "Tomato Ketchup, Rice Vinegar & Sugar",
+          "measure": "3 tbsp each"
+        },
+        {
+          "name": "Soy Sauce & Garlic",
+          "measure": "1 tbsp + 2 cloves"
+        }
+      ],
+      "instructions": "Coat chicken cubes in soy sauce, egg white, and cornstarch, then fry until golden and crisp. In a wok, stir-fry garlic, bell peppers, onions, and pineapple. Pour in the sweet-and-sour sauce mixture with a cornstarch slurry until glossy, toss in the crispy chicken immediately, and serve hot."
+    },
+    {
+      "id": "cn-beef-broccoli",
+      "name": "Beef and Broccoli Stir-Fry",
+      "thumbnail": "https://www.themealdb.com/images/media/meals/m0p0j81765568742.jpg",
+      "category": "Chinese",
+      "area": "Chinese",
+      "ingredients": [
+        {
+          "name": "Thinly Sliced Beef Sirloin",
+          "measure": "450 g"
+        },
+        {
+          "name": "Broccoli Florets (blanched)",
+          "measure": "3 cups"
+        },
+        {
+          "name": "Oyster Sauce & Dark Soy Sauce",
+          "measure": "2 tbsp + 1 tbsp"
+        },
+        {
+          "name": "Garlic, Ginger & Cornstarch",
+          "measure": "1 tbsp each"
+        },
+        {
+          "name": "Sesame Oil & Beef Stock",
+          "measure": "1 tsp + 1/3 cup"
+        }
+      ],
+      "instructions": "Marinate sliced beef with soy sauce, cornstarch, and a splash of oil for 15 minutes. Sear beef quickly in a smoking-hot wok and remove. Stir-fry garlic and ginger, add blanched broccoli, beef stock, oyster sauce, and cornstarch slurry, return beef, and toss until coated in a shiny savoury glaze."
+    },
+    {
+      "id": "cn-beef-lo-mein",
+      "name": "Beef Lo Mein (Stir-Fried Noodles)",
+      "thumbnail": "https://www.themealdb.com/images/media/meals/1529444830.jpg",
+      "category": "Chinese",
+      "area": "Chinese",
+      "ingredients": [
+        {
+          "name": "Fresh Egg Noodles (cooked & drained)",
+          "measure": "300 g"
+        },
+        {
+          "name": "Sliced Beef Strips",
+          "measure": "350 g"
+        },
+        {
+          "name": "Bok Choy, Carrots & Cabbage",
+          "measure": "2 cups"
+        },
+        {
+          "name": "Light & Dark Soy Sauce",
+          "measure": "2 tbsp + 1 tbsp"
+        },
+        {
+          "name": "Oyster Sauce, Garlic & Sesame Oil",
+          "measure": "1 tbsp + 1 tsp"
+        }
+      ],
+      "instructions": "Sear marinated beef strips quickly in a hot wok and set aside. Stir-fry garlic, carrots, cabbage, and bok choy for 2 minutes. Add cooked egg noodles, light and dark soy sauce, oyster sauce, and beef, tossing with tongs until evenly browned and steaming hot."
+    },
+    {
+      "id": "cn-kung-po-prawns",
+      "name": "Kung Po Prawns",
+      "thumbnail": "https://www.themealdb.com/images/media/meals/1525873040.jpg",
+      "category": "Chinese",
+      "area": "Chinese",
+      "ingredients": [
+        {
+          "name": "King Prawns (peeled & deveined)",
+          "measure": "400 g"
+        },
+        {
+          "name": "Roasted Peanuts or Cashews",
+          "measure": "1/3 cup"
+        },
+        {
+          "name": "Dried Red Chillies & Sichuan Peppercorns",
+          "measure": "6 whole + 1/2 tsp"
+        },
+        {
+          "name": "Bell Peppers, Spring Onions & Garlic",
+          "measure": "1 cup total"
+        },
+        {
+          "name": "Soy Sauce, Black Vinegar & Sugar",
+          "measure": "2 tbsp + 1 tbsp + 1 tsp"
+        }
+      ],
+      "instructions": "Toast dried chillies and Sichuan peppercorns gently in oil until fragrant. Stir-fry ginger, garlic, and bell peppers, add the prawns, and cook until pink. Pour in soy sauce, black vinegar, and sugar glaze, then fold in roasted nuts and spring onions right before serving."
+    },
+    {
+      "id": "cn-orange-chicken",
+      "name": "Crispy Chinese Orange Chicken",
+      "thumbnail": "https://www.themealdb.com/images/media/meals/s73ytv1765567838.jpg",
+      "category": "Chinese",
+      "area": "Chinese",
+      "ingredients": [
+        {
+          "name": "Boneless Chicken Bites",
+          "measure": "500 g"
+        },
+        {
+          "name": "Fresh Orange Juice & Zest",
+          "measure": "3/4 cup + 1 tbsp"
+        },
+        {
+          "name": "Soy Sauce, Brown Sugar & Vinegar",
+          "measure": "2 tbsp each"
+        },
+        {
+          "name": "Garlic, Ginger & Chilli Flakes",
+          "measure": "1 tsp each"
+        },
+        {
+          "name": "Cornstarch (for crisp coating & glaze)",
+          "measure": "1/2 cup"
+        }
+      ],
+      "instructions": "Toss chicken bites in beaten egg and cornstarch, then fry until extra crunchy. Simmer orange juice, zest, soy sauce, brown sugar, vinegar, garlic, and ginger with a cornstarch slurry until thick and syrupy. Fold in crispy chicken bites and garnish with sesame seeds."
+    },
+    {
+      "id": "cn-egg-drop-soup",
+      "name": "Classic Chinese Egg Drop Soup",
+      "thumbnail": "https://www.themealdb.com/images/media/meals/1529446137.jpg",
+      "category": "Chinese",
+      "area": "Chinese",
+      "ingredients": [
+        {
+          "name": "Rich Chicken Broth",
+          "measure": "4 cups"
+        },
+        {
+          "name": "Eggs (whisked smooth)",
+          "measure": "3 large"
+        },
+        {
+          "name": "Cornstarch Slurry",
+          "measure": "2 tbsp + 3 tbsp water"
+        },
+        {
+          "name": "Spring Onions, White Pepper & Sesame Oil",
+          "measure": "2 stalks + 1/2 tsp"
+        }
+      ],
+      "instructions": "Bring chicken broth to a gentle simmer with ginger and white pepper, then stir in cornstarch slurry until slightly thickened. Swirl the simmering soup in a steady circle and slowly drizzle in beaten eggs from a fork to create silky golden ribbons. Top with chopped spring onions and a drop of sesame oil."
+    },
+    {
+      "id": "cn-egg-rolls",
+      "name": "Crispy Chinese Spring Rolls",
+      "thumbnail": "https://www.themealdb.com/images/media/meals/grhn401765687086.jpg",
+      "category": "Chinese",
+      "area": "Chinese",
+      "ingredients": [
+        {
+          "name": "Spring Roll Wrappers",
+          "measure": "12 sheets"
+        },
+        {
+          "name": "Shredded Cabbage, Carrots & Bean Sprouts",
+          "measure": "3 cups"
+        },
+        {
+          "name": "Shiitake Mushrooms & Spring Onions",
+          "measure": "1/2 cup"
+        },
+        {
+          "name": "Soy Sauce, Sesame Oil & Ginger",
+          "measure": "2 tbsp + 1 tsp"
+        }
+      ],
+      "instructions": "Stir-fry shredded cabbage, carrots, mushrooms, ginger, soy sauce, and sesame oil on high heat for 2 minutes until dry and crisp; cool completely. Place filling on wrappers, roll tightly sealing edges with flour-water paste, and fry until golden crisp. Serve with sweet chilli sauce."
     }
   ]
 }
