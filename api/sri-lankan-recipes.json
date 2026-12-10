@@ -268,7 +268,7 @@
     {
       "id": "sl-polos-curry",
       "name": "Polos Curry (Young Jackfruit Curry)",
-      "thumbnail": "local:rice_curry.jpg",
+      "thumbnail": "local:polos_curry.jpg",
       "category": "Rice & Curry",
       "area": "Sri Lankan",
       "ingredients": [
@@ -430,6 +430,194 @@
         }
       ],
       "instructions": "Slow-cook marinated mutton with curd, fried onions, ginger-garlic, mint, and warm spices until tender. Parboil basmati rice with whole cardamom, cloves, and pandan leaf. Layer rice over the rich mutton gravy, top with saffron milk, ghee-roasted cashews, and sultanas, seal tightly, and steam on low heat for 20 minutes."
+    },
+    {
+      "id": "sl-mutton-curry",
+      "name": "Jaffna Mutton Curry (Elumas)",
+      "thumbnail": "local:mutton_curry.jpg",
+      "category": "Rice & Curry",
+      "area": "Sri Lankan",
+      "ingredients": [
+        {
+          "name": "Bone-in Mutton Pieces",
+          "measure": "750 g"
+        },
+        {
+          "name": "Jaffna Roasted Curry Powder",
+          "measure": "3 tbsp"
+        },
+        {
+          "name": "Thin & Thick Coconut Milk",
+          "measure": "1 cup each"
+        },
+        {
+          "name": "Curry Leaves, Fennel & Fenugreek Seeds",
+          "measure": "2 sprigs + 1 tsp"
+        },
+        {
+          "name": "Shallots, Garlic & Ginger",
+          "measure": "1/2 cup total"
+        },
+        {
+          "name": "Tamarind Paste & Lime Juice",
+          "measure": "1 tbsp each"
+        }
+      ],
+      "instructions": "Marinate mutton with Jaffna curry powder, turmeric, salt, and ginger-garlic paste. Temper shallots, fennel, fenugreek, and curry leaves in coconut oil, brown the mutton well, add thin coconut milk and tamarind water, and simmer slowly until tender. Stir in thick coconut milk and fresh lime juice."
+    },
+    {
+      "id": "sl-cashew-curry",
+      "name": "Sri Lankan Cashew Curry (Kaju Maluwa)",
+      "thumbnail": "local:cashew_curry.jpg",
+      "category": "Rice & Curry",
+      "area": "Sri Lankan",
+      "ingredients": [
+        {
+          "name": "Raw Cashew Nuts (soaked overnight)",
+          "measure": "250 g"
+        },
+        {
+          "name": "Green Peas (fresh or frozen)",
+          "measure": "1/2 cup"
+        },
+        {
+          "name": "Thick & Thin Coconut Milk",
+          "measure": "1 cup each"
+        },
+        {
+          "name": "Unroasted Curry Powder & Turmeric",
+          "measure": "1.5 tsp + 1/2 tsp"
+        },
+        {
+          "name": "Curry Leaves, Pandan & Cinnamon",
+          "measure": "1 sprig + 1 stick"
+        },
+        {
+          "name": "Sliced Onion, Garlic & Green Chillies",
+          "measure": "1/3 cup"
+        }
+      ],
+      "instructions": "Simmer soaked cashews with onion, garlic, green chillies, curry leaves, pandan, cinnamon, unroasted curry powder, and thin coconut milk until cashews soften. Add green peas and thick coconut milk, gently simmering until creamy pale-gold and fragrant."
+    },
+    {
+      "id": "sl-beetroot-curry",
+      "name": "Sri Lankan Beetroot Curry",
+      "thumbnail": "local:beetroot_curry.jpg",
+      "category": "Rice & Curry",
+      "area": "Sri Lankan",
+      "ingredients": [
+        {
+          "name": "Fresh Beetroot (peeled & thin strips)",
+          "measure": "400 g"
+        },
+        {
+          "name": "Thick Coconut Milk",
+          "measure": "3/4 cup"
+        },
+        {
+          "name": "Mustard Seeds, Fenugreek & Curry Leaves",
+          "measure": "1/2 tsp + 1 sprig"
+        },
+        {
+          "name": "Sliced Red Onion, Garlic & Green Chilli",
+          "measure": "1/3 cup"
+        },
+        {
+          "name": "Unroasted Curry Powder & Cinnamon",
+          "measure": "1 tsp + 1 piece"
+        }
+      ],
+      "instructions": "Temper mustard seeds, onions, garlic, green chillies, and curry leaves in oil. Toss in beetroot strips with curry powder, cinnamon, and a splash of water; cover and cook 10 minutes until tender. Pour in thick coconut milk and simmer 3 minutes until vibrant ruby-pink."
+    },
+    {
+      "id": "sl-ala-thel-dala",
+      "name": "Ala Thel Dala (Tempered Spiced Potatoes)",
+      "thumbnail": "https://www.themealdb.com/images/media/meals/1550441882.jpg",
+      "category": "Rice & Curry",
+      "area": "Sri Lankan",
+      "ingredients": [
+        {
+          "name": "Boiled Potatoes (cubed)",
+          "measure": "500 g"
+        },
+        {
+          "name": "Crushed Red Chilli Flakes (Kalli Miris)",
+          "measure": "1.5 tbsp"
+        },
+        {
+          "name": "Mustard Seeds & Turmeric",
+          "measure": "1 tsp + 1/2 tsp"
+        },
+        {
+          "name": "Sliced Onions, Garlic & Curry Leaves",
+          "measure": "1/2 cup + 2 sprigs"
+        },
+        {
+          "name": "Maldive Fish Flakes (optional)",
+          "measure": "1 tbsp"
+        }
+      ],
+      "instructions": "Heat coconut oil in a wide pan and pop mustard seeds. Saute sliced onions, garlic, and curry leaves until fragrant, then stir in turmeric, crushed chilli flakes, and Maldive fish. Add boiled potato cubes and toss over medium heat until golden and coated in spicy tempering."
+    },
+    {
+      "id": "sl-pork-curry",
+      "name": "Black Pork Curry (Uru Mas Kalu Curry)",
+      "thumbnail": "local:chicken_curry.jpg",
+      "category": "Rice & Curry",
+      "area": "Sri Lankan",
+      "ingredients": [
+        {
+          "name": "Pork Shoulder (cubed)",
+          "measure": "750 g"
+        },
+        {
+          "name": "Dark Roasted Curry Powder & Black Pepper",
+          "measure": "3 tbsp + 1.5 tbsp"
+        },
+        {
+          "name": "Goraka Paste & Coconut Vinegar",
+          "measure": "1.5 tbsp + 1 tbsp"
+        },
+        {
+          "name": "Curry Leaves, Pandan & Lemongrass",
+          "measure": "2 sprigs + 1 stalk"
+        },
+        {
+          "name": "Garlic, Ginger & Shallots",
+          "measure": "1/2 cup"
+        }
+      ],
+      "instructions": "Marinate pork cubes in dark roasted curry powder, cracked black pepper, goraka paste, vinegar, ginger-garlic, and salt. Brown onions, curry leaves, pandan, and lemongrass, add pork, and slow-braise in its own juices plus a splash of water until tender and coated in a deep smoky black gravy."
+    },
+    {
+      "id": "sl-gotukola-sambol",
+      "name": "Gotukola Sambol (Pennywort Salad)",
+      "thumbnail": "local:pol_sambol.jpg",
+      "category": "Rice & Curry",
+      "area": "Sri Lankan",
+      "ingredients": [
+        {
+          "name": "Fresh Gotukola Leaves (finely shredded)",
+          "measure": "2 cups"
+        },
+        {
+          "name": "Freshly Grated Coconut",
+          "measure": "1/2 cup"
+        },
+        {
+          "name": "Finely Sliced Shallots & Green Chillies",
+          "measure": "1/4 cup + 2 chillies"
+        },
+        {
+          "name": "Maldive Fish Flakes (optional)",
+          "measure": "1 tbsp"
+        },
+        {
+          "name": "Fresh Lime Juice & Salt",
+          "measure": "1.5 tbsp + to taste"
+        }
+      ],
+      "instructions": "Wash gotukola well, pat completely dry, and slice into ultra-fine ribbons. Right before serving, toss together with freshly grated coconut, sliced shallots, green chillies, Maldive fish, lime juice, and salt."
     },
     {
       "id": "sl-kottu",
@@ -594,6 +782,148 @@
       "instructions": "Mix kurakkan flour, wheat flour, grated coconut, finely sliced gotukola, red onions, green chillies, and salt. Add water slowly to form a soft dough, press into rounds on a greased banana leaf or board, and toast on a dry skillet until cooked through with lightly charred spots."
     },
     {
+      "id": "sl-mutton-kottu",
+      "name": "Mutton Kottu Roti",
+      "thumbnail": "local:kottu.jpg",
+      "category": "Kottu & Roti",
+      "area": "Sri Lankan",
+      "ingredients": [
+        {
+          "name": "Godamba Roti (shredded)",
+          "measure": "4 flatbreads"
+        },
+        {
+          "name": "Slow-Cooked Mutton Curry & Gravy",
+          "measure": "1.5 cups"
+        },
+        {
+          "name": "Eggs",
+          "measure": "2 large"
+        },
+        {
+          "name": "Leeks, Carrots & Green Chillies",
+          "measure": "1.5 cups"
+        },
+        {
+          "name": "Ginger, Garlic, Curry Leaves & Pepper",
+          "measure": "2 tbsp + 1 tsp"
+        }
+      ],
+      "instructions": "Stir-fry ginger, garlic, curry leaves, carrots, and leeks on a hot griddle. Scramble eggs directly on the pan, toss in shredded godamba roti and rich mutton curry with plenty of gravy, and chop vigorously with two blades until smoky and sizzling hot."
+    },
+    {
+      "id": "sl-isso-wade",
+      "name": "Isso Wade (Sri Lankan Prawn Fritters)",
+      "thumbnail": "local:vadai.jpg",
+      "category": "Kottu & Roti",
+      "area": "Sri Lankan",
+      "ingredients": [
+        {
+          "name": "Split Chana Dhal (soaked 3 hours)",
+          "measure": "1.5 cups"
+        },
+        {
+          "name": "Medium Prawns (with tail)",
+          "measure": "12 whole"
+        },
+        {
+          "name": "Red Onions, Curry Leaves & Dried Chillies",
+          "measure": "1/3 cup + 3 chillies"
+        },
+        {
+          "name": "Fennel Seeds, Turmeric & Salt",
+          "measure": "1 tsp + 1/2 tsp"
+        },
+        {
+          "name": "Oil for Deep Frying",
+          "measure": "as needed"
+        }
+      ],
+      "instructions": "Coarsely grind drained chana dhal with dried chillies and fennel without adding water. Fold in chopped red onions, curry leaves, turmeric, and salt. Press into flat discs, press one seasoned prawn firmly onto each disc, and deep-fry until crunchy golden brown. Serve with kochchi chilli slices."
+    },
+    {
+      "id": "sl-elawalu-roti",
+      "name": "Elawalu Roti (Vegetable Triangle Roti)",
+      "thumbnail": "local:roti.jpg",
+      "category": "Kottu & Roti",
+      "area": "Sri Lankan",
+      "ingredients": [
+        {
+          "name": "Wheat Flour & Oil (for dough)",
+          "measure": "2 cups + 3 tbsp"
+        },
+        {
+          "name": "Boiled Potatoes & Carrots (diced)",
+          "measure": "2 cups"
+        },
+        {
+          "name": "Leeks, Onions & Curry Leaves",
+          "measure": "1 cup"
+        },
+        {
+          "name": "Roasted Curry Powder, Pepper & Chilli",
+          "measure": "1 tbsp + 1 tsp"
+        }
+      ],
+      "instructions": "Knead a soft oiled dough and rest 1 hour. Cook a spiced dry potato, carrot, and leek curry filling and cool. Stretch dough thin, place filling in the center, fold into neat triangles, and pan-toast on a hot skillet with a brush of oil until crisp golden on all sides."
+    },
+    {
+      "id": "sl-veechu-roti",
+      "name": "Veechu Roti (Godamba Parotta) & Curry",
+      "thumbnail": "local:roti.jpg",
+      "category": "Kottu & Roti",
+      "area": "Sri Lankan",
+      "ingredients": [
+        {
+          "name": "All-Purpose Flour",
+          "measure": "2.5 cups"
+        },
+        {
+          "name": "Egg (optional) & Warm Water",
+          "measure": "1 egg + 3/4 cup"
+        },
+        {
+          "name": "Vegetable Oil or Ghee",
+          "measure": "4 tbsp"
+        },
+        {
+          "name": "Salt & Sugar Pinch",
+          "measure": "1 tsp + 1/2 tsp"
+        }
+      ],
+      "instructions": "Knead a very supple elastic dough and rest submerged lightly in oil for 2 hours. Stretch each dough ball paper-thin on an oiled counter, fold into a layered square parcel, and cook on a hot tawa with ghee until flaky and golden. Serve with spicy chicken or mutton gravy."
+    },
+    {
+      "id": "sl-seeni-sambol-paan",
+      "name": "Roast Paan & Seeni Sambol",
+      "thumbnail": "local:pol_sambol.jpg",
+      "category": "Kottu & Roti",
+      "area": "Sri Lankan",
+      "ingredients": [
+        {
+          "name": "Crusty Sri Lankan Roast Paan",
+          "measure": "1 loaf"
+        },
+        {
+          "name": "Red Onions (thinly sliced)",
+          "measure": "500 g"
+        },
+        {
+          "name": "Chilli Flakes, Cinnamon & Cardamom",
+          "measure": "2 tbsp + 2 pods"
+        },
+        {
+          "name": "Tamarind Pulp & Sugar / Jaggery",
+          "measure": "2 tbsp + 2 tbsp"
+        },
+        {
+          "name": "Maldive Fish & Curry Leaves",
+          "measure": "2 tbsp + 2 sprigs"
+        }
+      ],
+      "instructions": "Slowly caramelize sliced red onions with curry leaves, cinnamon, cardamom, and pandan in oil over low heat for 25 minutes until deep mahogany. Stir in chilli flakes, Maldive fish, tamarind pulp, and sugar, cooking until glossy sweet-spicy jam forms. Serve generously tucked inside warm crusty roast paan."
+    },
+    {
       "id": "sl-kiribath",
       "name": "Kiribath (Milk Rice) & Lunumiris",
       "thumbnail": "local:kiribath.jpg",
@@ -746,6 +1076,140 @@
         }
       ],
       "instructions": "Swirl a ladle of fermented hopper batter in a hot appachatti to form crisp lace edges. Immediately pour 2 tablespoons of thick sweetened coconut milk into the soft center, cover with a lid, and steam for 1-2 minutes until the milky center thickens into a luscious custard while edges remain golden crisp."
+    },
+    {
+      "id": "sl-thosai",
+      "name": "Sri Lankan Thosai (Crispy Dosa) & Sambar",
+      "thumbnail": "local:thosai.jpg",
+      "category": "Hoppers & Breakfast",
+      "area": "Sri Lankan",
+      "ingredients": [
+        {
+          "name": "Parboiled Rice & Urad Dhal (Ulundu)",
+          "measure": "2 cups + 1/2 cup"
+        },
+        {
+          "name": "Fenugreek Seeds",
+          "measure": "1 tsp"
+        },
+        {
+          "name": "Toor Dhal, Drumstick & Tamarind (for Sambar)",
+          "measure": "1 cup + 1 tbsp"
+        },
+        {
+          "name": "Coconut Chutney (to serve)",
+          "measure": "1/2 cup"
+        }
+      ],
+      "instructions": "Soak rice, urad dhal, and fenugreek for 5 hours, grind into a smooth batter, and ferment overnight. Ladle onto a hot seasoned tawa, spread outward into a thin crisp crepe, drizzle oil around edges, and fold when golden. Serve hot with vegetable sambar and fresh coconut chutney."
+    },
+    {
+      "id": "sl-ulundu-wade",
+      "name": "Ulundu Wade (Crispy Lentil Vadai)",
+      "thumbnail": "local:vadai.jpg",
+      "category": "Hoppers & Breakfast",
+      "area": "Sri Lankan",
+      "ingredients": [
+        {
+          "name": "Whole Urad Dhal (soaked 4 hours)",
+          "measure": "1.5 cups"
+        },
+        {
+          "name": "Chopped Onions, Green Chillies & Curry Leaves",
+          "measure": "1/3 cup"
+        },
+        {
+          "name": "Crushed Black Peppercorns & Ginger",
+          "measure": "1 tsp each"
+        },
+        {
+          "name": "Salt & Oil for Frying",
+          "measure": "to taste"
+        }
+      ],
+      "instructions": "Grind drained urad dhal with minimal ice-cold water into a light fluffy batter. Fold in finely chopped onions, green chillies, curry leaves, ginger, cracked pepper, and salt. Shape wet-handed rings with a center hole and deep-fry until crisp outside and pillowy soft inside."
+    },
+    {
+      "id": "sl-imbul-kiribath",
+      "name": "Imbul Kiribath (Pani Pol Stuffed Milk Rice)",
+      "thumbnail": "local:kiribath.jpg",
+      "category": "Hoppers & Breakfast",
+      "area": "Sri Lankan",
+      "ingredients": [
+        {
+          "name": "Prepared Warm Kiribath (Milk Rice)",
+          "measure": "4 cups"
+        },
+        {
+          "name": "Freshly Grated Coconut",
+          "measure": "1.5 cups"
+        },
+        {
+          "name": "Kithul Treacle & Jaggery",
+          "measure": "1/2 cup + 50 g"
+        },
+        {
+          "name": "Cardamom & Pinch of Salt",
+          "measure": "1/2 tsp"
+        }
+      ],
+      "instructions": "Cook grated coconut with kithul treacle, jaggery, and cardamom into a rich pani-pol filling. Flatten warm soft kiribath onto plastic wrap or banana leaf, spoon pani-pol in the center, and roll into tight neat oval parcels."
+    },
+    {
+      "id": "sl-kola-kenda",
+      "name": "Kola Kenda (Herbal Green Porridge)",
+      "thumbnail": "local:rice_curry.jpg",
+      "category": "Hoppers & Breakfast",
+      "area": "Sri Lankan",
+      "ingredients": [
+        {
+          "name": "Red Kekulu Rice",
+          "measure": "1/2 cup"
+        },
+        {
+          "name": "Gotukola or Hathawariya Leaves (blended)",
+          "measure": "2 cups"
+        },
+        {
+          "name": "Thick Coconut Milk",
+          "measure": "1.5 cups"
+        },
+        {
+          "name": "Garlic Cloves, Ginger & Salt",
+          "measure": "3 cloves + 1/2 tsp"
+        },
+        {
+          "name": "Jaggery Cube (to serve)",
+          "measure": "1 cube"
+        }
+      ],
+      "instructions": "Simmer red rice with garlic, ginger, and plenty of water until completely soft and creamy. Blend fresh gotukola leaves with water and strain the vibrant green juice. Lower the heat, stir in thick coconut milk and green herbal juice for 2 minutes without boiling, season lightly, and serve hot with jaggery on the side."
+    },
+    {
+      "id": "sl-kurakkan-pittu",
+      "name": "Kurakkan Pittu (Finger Millet Pittu)",
+      "thumbnail": "local:pittu.jpg",
+      "category": "Hoppers & Breakfast",
+      "area": "Sri Lankan",
+      "ingredients": [
+        {
+          "name": "Kurakkan (Finger Millet) Flour",
+          "measure": "1.5 cups"
+        },
+        {
+          "name": "Roasted Rice Flour",
+          "measure": "1/2 cup"
+        },
+        {
+          "name": "Freshly Grated Coconut",
+          "measure": "1.5 cups"
+        },
+        {
+          "name": "Warm Salted Water & Coconut Milk",
+          "measure": "1/2 cup + 1 cup"
+        }
+      ],
+      "instructions": "Rub kurakkan flour and rice flour with warm salted water to form tiny damp crumbs. Toss gently with fresh grated coconut, pack loosely into a steamer cylinder, and steam 12 minutes. Serve warm with thick coconut milk, lunumiris, or fish curry."
     },
     {
       "id": "sl-watalappan",
@@ -1016,6 +1480,110 @@
         }
       ],
       "instructions": "Scoop thick, creamy chilled buffalo curd into serving bowls, keeping the rich top layer intact. Generously drizzle pure dark kithul treacle across the curd just before serving and finish with toasted cashews if desired."
+    },
+    {
+      "id": "sl-thala-guli",
+      "name": "Thala Guli (Sesame & Jaggery Balls)",
+      "thumbnail": "local:thala_guli.jpg",
+      "category": "Desserts & Sweets",
+      "area": "Sri Lankan",
+      "ingredients": [
+        {
+          "name": "Toasted White or Black Sesame Seeds",
+          "measure": "2 cups"
+        },
+        {
+          "name": "Kithul Jaggery (grated)",
+          "measure": "1.5 cups"
+        },
+        {
+          "name": "Pinch of Salt & Cardamom",
+          "measure": "1/4 tsp each"
+        }
+      ],
+      "instructions": "Dry-toast sesame seeds until fragrant and golden. Pound or pulse warm sesame seeds with grated kithul jaggery, cardamom, and a pinch of salt until the natural sesame oils bind with the jaggery into a pliable paste. Roll into bite-sized balls."
+    },
+    {
+      "id": "sl-sago-pudding",
+      "name": "Sawu Pudding (Sri Lankan Sago & Jaggery)",
+      "thumbnail": "local:sago_pudding.jpg",
+      "category": "Desserts & Sweets",
+      "area": "Sri Lankan",
+      "ingredients": [
+        {
+          "name": "Small Sago Pearls (Sawu)",
+          "measure": "1/2 cup"
+        },
+        {
+          "name": "Thick Coconut Milk",
+          "measure": "1.5 cups"
+        },
+        {
+          "name": "Kithul Jaggery or Treacle",
+          "measure": "3/4 cup"
+        },
+        {
+          "name": "Cardamom, Sultanas & Cashews",
+          "measure": "1/2 tsp + 2 tbsp"
+        }
+      ],
+      "instructions": "Simmer rinsed sago pearls in water stirring gently until translucent. Pour in melted kithul jaggery syrup, cardamom, and thick coconut milk, simmering on low heat until rich and glossy. Garnish with roasted cashews and sultanas; serve warm or chilled."
+    },
+    {
+      "id": "sl-aasmi",
+      "name": "Aasmi (Crispy Coconut Lace Sweet)",
+      "thumbnail": "local:kokis.jpg",
+      "category": "Desserts & Sweets",
+      "area": "Sri Lankan",
+      "ingredients": [
+        {
+          "name": "Raw White Rice Flour",
+          "measure": "2 cups"
+        },
+        {
+          "name": "Thick Coconut Milk",
+          "measure": "1.5 cups"
+        },
+        {
+          "name": "Davul Kurundu (Cinnamon Leaf) Mucilage Juice",
+          "measure": "1/2 cup"
+        },
+        {
+          "name": "Sugar Syrup (tinted pink/white)",
+          "measure": "1 cup"
+        },
+        {
+          "name": "Coconut Oil (for frying)",
+          "measure": "as needed"
+        }
+      ],
+      "instructions": "Whisk rice flour, coconut milk, and strained davul kurundu leaf juice into a silky batter. Drizzle fine threads through a perforated coconut shell into hot oil to form lacy rounds, fold into half-moons, cool completely, rest a couple days, and re-fry crisp before drizzling glossy sugar syrup."
+    },
+    {
+      "id": "sl-aggala",
+      "name": "Aggala (Spiced Roasted Rice Balls)",
+      "thumbnail": "local:aluwa.jpg",
+      "category": "Desserts & Sweets",
+      "area": "Sri Lankan",
+      "ingredients": [
+        {
+          "name": "Roasted Red Rice Flour (Haal Piti)",
+          "measure": "2 cups"
+        },
+        {
+          "name": "Kithul Treacle & Jaggery",
+          "measure": "3/4 cup + 100 g"
+        },
+        {
+          "name": "Freshly Grated Coconut",
+          "measure": "1/2 cup"
+        },
+        {
+          "name": "Freshly Cracked Black Pepper & Salt",
+          "measure": "1/2 tsp + 1/4 tsp"
+        }
+      ],
+      "instructions": "Simmer kithul treacle, jaggery, grated coconut, and black pepper into a thick sticky syrup. Mix in roasted rice flour while warm until a firm crumbly dough comes together, then shape into compact spiced sweet balls."
     },
     {
       "id": "cn-fried-rice",
