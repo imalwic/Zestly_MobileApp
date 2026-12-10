@@ -186,7 +186,7 @@ export const SRI_LANKAN_MEALS: MealDetail[] = [
   {
     id: 'sl-devilled-chicken',
     name: 'Sri Lankan Devilled Chicken',
-    thumbnail: 'local:chicken_curry.jpg',
+    thumbnail: 'local:devilled_chicken.jpg',
     category: 'Rice & Curry',
     area: 'Sri Lankan',
     ingredients: [
@@ -285,7 +285,7 @@ export const SRI_LANKAN_MEALS: MealDetail[] = [
   {
     id: 'sl-pork-curry',
     name: 'Black Pork Curry (Uru Mas Kalu Curry)',
-    thumbnail: 'local:chicken_curry.jpg',
+    thumbnail: 'local:pork_curry.jpg',
     category: 'Rice & Curry',
     area: 'Sri Lankan',
     ingredients: [
@@ -301,7 +301,7 @@ export const SRI_LANKAN_MEALS: MealDetail[] = [
   {
     id: 'sl-gotukola-sambol',
     name: 'Gotukola Sambol (Pennywort Salad)',
-    thumbnail: 'local:pol_sambol.jpg',
+    thumbnail: 'local:gotukola.jpg',
     category: 'Rice & Curry',
     area: 'Sri Lankan',
     ingredients: [
@@ -351,7 +351,7 @@ export const SRI_LANKAN_MEALS: MealDetail[] = [
   {
     id: 'sl-pol-roti',
     name: 'Pol Roti with Lunumiris',
-    thumbnail: 'local:roti.jpg',
+    thumbnail: 'local:flat_roti.jpg',
     category: 'Kottu & Roti',
     area: 'Sri Lankan',
     ingredients: [
@@ -384,7 +384,7 @@ export const SRI_LANKAN_MEALS: MealDetail[] = [
   {
     id: 'sl-herb-roti',
     name: 'Gotukola & Kurakkan Pol Roti',
-    thumbnail: 'local:roti.jpg',
+    thumbnail: 'local:flat_roti.jpg',
     category: 'Kottu & Roti',
     area: 'Sri Lankan',
     ingredients: [
@@ -416,7 +416,7 @@ export const SRI_LANKAN_MEALS: MealDetail[] = [
   {
     id: 'sl-isso-wade',
     name: 'Isso Wade (Sri Lankan Prawn Fritters)',
-    thumbnail: 'local:vadai.jpg',
+    thumbnail: 'local:isso_wade.jpg',
     category: 'Kottu & Roti',
     area: 'Sri Lankan',
     ingredients: [
@@ -447,7 +447,7 @@ export const SRI_LANKAN_MEALS: MealDetail[] = [
   {
     id: 'sl-veechu-roti',
     name: 'Veechu Roti (Godamba Parotta) & Curry',
-    thumbnail: 'local:roti.jpg',
+    thumbnail: 'local:parotta.jpg',
     category: 'Kottu & Roti',
     area: 'Sri Lankan',
     ingredients: [
@@ -462,7 +462,7 @@ export const SRI_LANKAN_MEALS: MealDetail[] = [
   {
     id: 'sl-seeni-sambol-paan',
     name: 'Roast Paan & Seeni Sambol',
-    thumbnail: 'local:pol_sambol.jpg',
+    thumbnail: 'local:roast_paan.jpg',
     category: 'Kottu & Roti',
     area: 'Sri Lankan',
     ingredients: [
@@ -494,7 +494,7 @@ export const SRI_LANKAN_MEALS: MealDetail[] = [
   {
     id: 'sl-hoppers',
     name: 'Crispy Egg Hoppers (Biththara Appa)',
-    thumbnail: 'local:hoppers.jpg',
+    thumbnail: 'local:egg_hopper.jpg',
     category: 'Hoppers & Breakfast',
     area: 'Sri Lankan',
     ingredients: [
@@ -604,7 +604,7 @@ export const SRI_LANKAN_MEALS: MealDetail[] = [
   {
     id: 'sl-kola-kenda',
     name: 'Kola Kenda (Herbal Green Porridge)',
-    thumbnail: 'local:rice_curry.jpg',
+    thumbnail: 'local:kola_kenda.jpg',
     category: 'Hoppers & Breakfast',
     area: 'Sri Lankan',
     ingredients: [
@@ -765,7 +765,7 @@ export const SRI_LANKAN_MEALS: MealDetail[] = [
   {
     id: 'sl-curd-treacle',
     name: 'Buffalo Curd & Kithul Treacle (Meekiri)',
-    thumbnail: 'local:watalappan.jpg',
+    thumbnail: 'local:curd_treacle.jpg',
     category: 'Desserts & Sweets',
     area: 'Sri Lankan',
     ingredients: [
@@ -824,7 +824,7 @@ export const SRI_LANKAN_MEALS: MealDetail[] = [
   {
     id: 'sl-aggala',
     name: 'Aggala (Spiced Roasted Rice Balls)',
-    thumbnail: 'local:aluwa.jpg',
+    thumbnail: 'local:thala_guli.jpg',
     category: 'Desserts & Sweets',
     area: 'Sri Lankan',
     ingredients: [

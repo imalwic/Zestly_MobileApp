@@ -29,6 +29,16 @@ const LOCAL_MEAL_IMAGES: Record<string, ImageSourcePropType> = {
   'local:mutton_curry.jpg': require('../../../assets/meals/mutton_curry.jpg'),
   'local:sago_pudding.jpg': require('../../../assets/meals/sago_pudding.jpg'),
   'local:thala_guli.jpg': require('../../../assets/meals/thala_guli.jpg'),
+  'local:devilled_chicken.jpg': require('../../../assets/meals/devilled_chicken.jpg'),
+  'local:pork_curry.jpg': require('../../../assets/meals/pork_curry.jpg'),
+  'local:egg_hopper.jpg': require('../../../assets/meals/egg_hopper.jpg'),
+  'local:curd_treacle.jpg': require('../../../assets/meals/curd_treacle.jpg'),
+  'local:kola_kenda.jpg': require('../../../assets/meals/kola_kenda.jpg'),
+  'local:parotta.jpg': require('../../../assets/meals/parotta.jpg'),
+  'local:isso_wade.jpg': require('../../../assets/meals/isso_wade.jpg'),
+  'local:flat_roti.jpg': require('../../../assets/meals/flat_roti.jpg'),
+  'local:roast_paan.jpg': require('../../../assets/meals/roast_paan.jpg'),
+  'local:gotukola.jpg': require('../../../assets/meals/gotukola.jpg'),
 };
 
 /** Resolves either a bundled Sri Lankan dish asset key or an HTTPS URL into an Image source. */
