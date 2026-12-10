@@ -4,11 +4,13 @@ import React, { useState } from 'react';
 import {
   Alert,
   Image,
+  type ImageSourcePropType,
   Modal,
   Pressable,
   ScrollView,
   StyleSheet,
   Text,
+  useWindowDimensions,
   View,
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -30,7 +32,10 @@ export function DetailsScreen() {
   const dispatch = useAppDispatch();
   const { toggle } = useToggleFavourite();
   const { meal, isLoading, isError, refetch, isFavourite, note } = useMealDetails(mealId);
-  const [previewVisible, setPreviewVisible] = useState(false);
+  const { width: windowWidth } = useWindowDimensions();
+  const [previewSource, setPreviewSource] = useState<ImageSourcePropType | null>(null);
+  const heroHeight = Math.min(Math.round(windowWidth * 0.75), 360);
+  const heroDimensions = { width: windowWidth, height: heroHeight };
 
   const handleOpenEditor = () => {
     navigation.navigate('NoteEditor', {
@@ -83,12 +88,20 @@ export function DetailsScreen() {
         />
       ) : (
         <ScrollView contentContainerStyle={{ paddingBottom: spacing.xxl }}>
-          <View style={styles.heroContainer}>
-            <Image
-              source={resolveMealImageSource(meal.thumbnail)}
-              style={[styles.heroImage, { backgroundColor: colors.surfaceSubtle }]}
-              resizeMode="cover"
-            />
+          <View style={[styles.heroContainer, heroDimensions]}>
+            <Pressable
+              onPress={() => setPreviewSource(resolveMealImageSource(meal.thumbnail))}
+              accessibilityRole="button"
+              accessibilityLabel={`Preview ${meal.name} photo`}
+              style={heroDimensions}
+            >
+              <Image
+                key={meal.id}
+                source={resolveMealImageSource(meal.thumbnail)}
+                style={[heroDimensions, { backgroundColor: colors.surfaceSubtle }]}
+                resizeMode="cover"
+              />
+            </Pressable>
             <View style={[styles.heroOverlayControls, { padding: spacing.md }]}>
               <Pressable
                 onPress={() => navigation.goBack()}
@@ -208,7 +221,7 @@ export function DetailsScreen() {
 
                     {photoUri ? (
                       <Pressable
-                        onPress={() => setPreviewVisible(true)}
+                        onPress={() => setPreviewSource({ uri: photoUri })}
                         accessibilityRole="button"
                         accessibilityLabel="Preview dish photo"
                         style={[styles.photoRow, { marginTop: spacing.md }]}
@@ -321,14 +334,14 @@ export function DetailsScreen() {
       )}
 
       <Modal
-        visible={previewVisible && Boolean(photoUri)}
+        visible={Boolean(previewSource)}
         transparent
         animationType="fade"
-        onRequestClose={() => setPreviewVisible(false)}
+        onRequestClose={() => setPreviewSource(null)}
       >
         <View style={[styles.modalBackdrop, { backgroundColor: colors.overlay }]}>
           <Pressable
-            onPress={() => setPreviewVisible(false)}
+            onPress={() => setPreviewSource(null)}
             accessibilityRole="button"
             accessibilityLabel="Close photo preview"
             style={[
@@ -338,8 +351,8 @@ export function DetailsScreen() {
           >
             <Icon name="x" size={22} color={colors.text} />
           </Pressable>
-          {photoUri ? (
-            <Image source={{ uri: photoUri }} style={styles.fullPhoto} resizeMode="contain" />
+          {previewSource ? (
+            <Image source={previewSource} style={styles.fullPhoto} resizeMode="contain" />
           ) : null}
         </View>
       </Modal>
@@ -353,16 +366,14 @@ const styles = StyleSheet.create({
   },
   heroContainer: {
     position: 'relative',
-  },
-  heroImage: {
-    width: '100%',
-    aspectRatio: 16 / 10,
+    overflow: 'hidden',
   },
   heroOverlayControls: {
     position: 'absolute',
     top: 0,
     left: 0,
     right: 0,
+    zIndex: 2,
     flexDirection: 'row',
     justifyContent: 'space-between',
   },
