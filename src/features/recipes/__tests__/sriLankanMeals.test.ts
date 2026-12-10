@@ -16,7 +16,7 @@ describe('Sri Lankan & Chinese recipes catalog', () => {
       'Desserts & Sweets',
       'Chinese',
     ]);
-    expect(SRI_LANKAN_MEALS.length).toBeGreaterThanOrEqual(35);
+    expect(SRI_LANKAN_MEALS.length).toBeGreaterThanOrEqual(55);
     expect(isSriLankanCategory('Rice & Curry')).toBe(true);
     expect(isSriLankanCategory('Desserts & Sweets')).toBe(true);
     expect(isSriLankanCategory('Chinese')).toBe(true);
@@ -33,11 +33,34 @@ describe('Sri Lankan & Chinese recipes catalog', () => {
         'sl-crab-curry',
         'sl-devilled-chicken',
         'sl-biryani',
+        'sl-mutton-curry',
+        'sl-cashew-curry',
+        'sl-beetroot-curry',
+        'sl-pork-curry',
+      ]),
+    );
+
+    const kottuAndRoti = getSriLankanMealsByCategory('Kottu & Roti').map((m) => m.id);
+    expect(kottuAndRoti).toEqual(
+      expect.arrayContaining([
+        'sl-kottu',
+        'sl-mutton-kottu',
+        'sl-isso-wade',
+        'sl-elawalu-roti',
+        'sl-seeni-sambol-paan',
       ]),
     );
 
     const breakfast = getSriLankanMealsByCategory('Hoppers & Breakfast').map((m) => m.id);
-    expect(breakfast).toEqual(expect.arrayContaining(['sl-pittu', 'sl-milk-hoppers']));
+    expect(breakfast).toEqual(
+      expect.arrayContaining([
+        'sl-pittu',
+        'sl-milk-hoppers',
+        'sl-thosai',
+        'sl-ulundu-wade',
+        'sl-kola-kenda',
+      ]),
+    );
 
     const desserts = getSriLankanMealsByCategory('Desserts & Sweets').map((m) => m.id);
     expect(desserts).toEqual(
@@ -51,6 +74,10 @@ describe('Sri Lankan & Chinese recipes catalog', () => {
         'sl-kokis',
         'sl-pani-pol',
         'sl-curd-treacle',
+        'sl-thala-guli',
+        'sl-sago-pudding',
+        'sl-aasmi',
+        'sl-aggala',
       ]),
     );
   });
