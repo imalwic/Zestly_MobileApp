@@ -9,7 +9,7 @@ Built for **IN3210 Mobile Applications Development — Assignment 2: Build Your 
 - **Bonus (+5)**: Dark mode toggle in Profile, remembered across restarts
 - **Authentication**: [DummyJSON](https://dummyjson.com/docs/auth) (`POST /auth/login`, `GET /auth/me`, simulated `POST /users/add`)
 
-> **Demo login note:** Registration is simulated as allowed by the assignment (`POST /users/add` returns a created payload without storing new users); use the DummyJSON demo account **`emilys` / `emilyspass`** to log in.
+> **Authentication note:** Use the DummyJSON demo account **`emilys` / `emilyspass`** to log in via `POST /auth/login` + `GET /auth/me`, or create a new account on the **Register** screen (`POST /users/add` simulated API + secure local credential storage in `expo-secure-store`) and sign in immediately with your newly created credentials.
 
 ---
 
@@ -51,10 +51,17 @@ npx expo start
 
 Scan the QR code in the terminal using **Expo Go** (Android) or the Camera app (iOS).
 
+### Standalone Android APK Build (EAS Cloud)
+
+```bash
+npx eas-cli@latest login
+npx eas-cli@latest build --platform android --profile preview
+```
+
 ### Quality & Test Commands
 
 ```bash
-npm test            # Run Jest unit tests (10 suites, 32 tests)
+npm test            # Run Jest unit tests (11 suites, 34 tests)
 npm run typecheck   # TypeScript strict check (npx tsc --noEmit)
 npm run lint        # ESLint check (0 errors)
 ```
@@ -118,9 +125,10 @@ Only `['favourites', 'notes', 'settings']` are persisted via an explicit `redux-
 
 ## Screenshots
 
-> Add Expo Go screenshots here before final submission:
-> - Opening Splash & Login / Register screens
-> - Home screen (Sri Lankan categories & dishes in light and dark mode)
-> - Details screen (saved recipe with personal note & dish photo)
-> - Note & photo editor + Permission denied modal
-> - Favourites & Profile (with Edit Profile & photo upload) screens
+| Login | Register | Home | Details (Twist: Note & Photo) |
+| :---: | :---: | :---: | :---: |
+| <img src="docs/screenshots/login.jpg" width="210" alt="Login Screen" /> | <img src="docs/screenshots/register.jpg" width="210" alt="Register Screen" /> | <img src="docs/screenshots/home.jpg" width="210" alt="Home Screen" /> | <img src="docs/screenshots/details.jpg" width="210" alt="Details Screen with Note and Photo" /> |
+
+| Note & Photo Editor (Twist) | Favourites | Profile & Dark Mode | Edit Profile |
+| :---: | :---: | :---: | :---: |
+| <img src="docs/screenshots/note-editor.jpg" width="210" alt="Note and Photo Editor" /> | <img src="docs/screenshots/favourites.jpg" width="210" alt="Favourites Screen" /> | <img src="docs/screenshots/profile.jpg" width="210" alt="Profile Screen" /> | <img src="docs/screenshots/edit-profile.jpg" width="210" alt="Edit Profile Modal" /> |

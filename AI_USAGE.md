@@ -7,7 +7,7 @@ This document records how AI tools were used while building **Zestly** and concr
 - Bootstrapping the Expo SDK 58 TypeScript workspace, ESLint 9 flat config, Prettier, and Jest (`jest-expo`) setup.
 - Implementing the theme token system, reusable UI primitives (`src/shared/ui/`), animated opening splash screen, and feature-based slices/RTK Query APIs.
 - Building the personal notes/photos twist, permission handling, editable user profile with avatar persistence, and Sri Lankan recipe & dessert catalog.
-- Writing 10 Jest test suites (32 unit tests) covering Zod schemas, Redux slices, permission mapping, photo cleanup, recipe mappers, Sri Lankan recipes, profile editing, and `redux-persist` configuration.
+- Writing 11 Jest test suites (34 unit tests) covering Zod schemas, Redux slices, permission mapping, photo cleanup, recipe mappers, Sri Lankan recipes, registered auth persistence, profile editing, and `redux-persist` configuration.
 
 ## Real Cases Where AI Output Was Corrected
 
@@ -22,3 +22,7 @@ This document records how AI tools were used while building **Zestly** and concr
 3. **React 19 ESLint hooks rules (`react-hooks/set-state-in-effect` and `react-hooks/refs`)**:
    - *Initial code*: Using `useEffect` to reset `selectedCategory` in `useMealsByCategory`, and accessing `useRef(new Animated.Value(0)).current` during render in `OpeningSplash.tsx`, triggered React 19 ESLint errors.
    - *Correction*: Replaced the category reset effect with a derived `useMemo` value (`activeCategory`) and switched `OpeningSplash.tsx` animated values to lazy `useState(() => new Animated.Value(...))`, bringing ESLint to 0 errors.
+
+4. **Android Fabric `<Image>` sizing in `DetailsScreen.tsx`**:
+   - *Initial code*: Used `width: '100%'` with `aspectRatio: 16 / 10` inside a `ScrollView` without explicit pixel height, which risked layout clipping/over-cropping portrait and square dish photos on Android.
+   - *Correction*: Computed explicit numeric `width` and `height` (`4:3`, capped at `360px`) from `useWindowDimensions()`, keyed `<Image>` by `meal.id`, and wired hero image press to the full-size `contain` preview modal.
