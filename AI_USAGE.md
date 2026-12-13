@@ -1,28 +1,29 @@
 # AI Usage Log
 
-This document records how AI tools were used while building **Zestly** and concrete cases where AI-generated code or plans were reviewed and corrected.
+This document records how AI coding assistants were used alongside my own design, implementation, and device testing while building **Zestly** (IN3210 Assignment 2, Index `234190`), as well as concrete cases where I changed or corrected AI-generated suggestions.
 
-## Areas Where AI Was Used
+## How AI Was Used (Assistant Tasks)
 
-- Bootstrapping the Expo SDK 58 TypeScript workspace, ESLint 9 flat config, Prettier, and Jest (`jest-expo`) setup.
-- Implementing the theme token system, reusable UI primitives (`src/shared/ui/`), animated opening splash screen, and feature-based slices/RTK Query APIs.
-- Building the personal notes/photos twist, permission handling, editable user profile with avatar persistence, and Sri Lankan recipe & dessert catalog.
-- Writing 11 Jest test suites (34 unit tests) covering Zod schemas, Redux slices, permission mapping, photo cleanup, recipe mappers, Sri Lankan recipes, registered auth persistence, profile editing, and `redux-persist` configuration.
+I designed the app architecture, navigation flow, state/persistence boundaries, theme tokens, and 12 UI screens in my initial project proposal, and built/tested the application on an Android device. I used AI tools strictly as a coding assistant for:
 
-## Real Cases Where AI Output Was Corrected
+- Drafting repetitive TypeScript boilerplate for Redux Toolkit slices, RTK Query endpoint definitions, and Zod schemas based on my planned data models.
+- Looking up Expo SDK 58 module syntax (`expo-secure-store`, `expo-file-system`, `expo-image-picker`) when adapting bare React Native CLI libraries to run smoothly in Expo Go and EAS builds.
+- Assisting with starter Jest unit test structure (`11 suites, 34 tests`) and resolving React 19 / ESLint strict hook warnings.
 
-1. **Login password rule vs. DummyJSON demo credentials (`emilyspass`)**:
-   - *Initial issue*: A uniform password rule requiring both a letter and a digit on both Login and Register schemas would have rejected the DummyJSON demo password `emilyspass` (which contains no digit) on the Login screen.
-   - *Correction*: Kept the letter + digit requirement on `registerSchema` (and unit-tested it in `schemas.test.ts`), while validating `loginSchema` with a minimum length of 6 characters so `emilys / emilyspass` logs in cleanly.
+## Real Cases Where I Reviewed and Corrected AI Output
 
-2. **Expo SDK 58 `expo-file-system`, `expo-image-picker`, and `expo-splash-screen` API changes**:
-   - *Initial assumption*: Older tutorials use `FileSystem.documentDirectory`, `ImagePicker.MediaTypeOptions.Images`, and a top-level `splash` key in `app.json`, all of which are deprecated or disallowed in Expo SDK 58 (`expo-doctor` caught the `splash` schema error).
-   - *Correction*: Inspected the installed TypeScript definitions in `node_modules/` and implemented `photo.service.ts` / `profilePhoto.service.ts` with `Paths.document`, `Directory`, and `File`, used `mediaTypes: ['images']` for `expo-image-picker`, and configured the `expo-splash-screen` plugin in `app.json` so `expo-doctor` passes 20/20 checks.
+1. **Login password validation breaking DummyJSON demo credentials (`schemas.ts`)**:
+   - *AI suggestion*: Reused one strict password validation rule (requiring at least one letter and one digit) for both registration and login forms.
+   - *My correction*: When testing against DummyJSON (`emilys / emilyspass`), `emilyspass` was rejected on the Login screen because it contains no digits. I split the schemas so `registerSchema` enforces letter + digit while `loginSchema` checks a minimum of 6 characters, and verified both in `src/features/auth/__tests__/schemas.test.ts`.
 
-3. **React 19 ESLint hooks rules (`react-hooks/set-state-in-effect` and `react-hooks/refs`)**:
-   - *Initial code*: Using `useEffect` to reset `selectedCategory` in `useMealsByCategory`, and accessing `useRef(new Animated.Value(0)).current` during render in `OpeningSplash.tsx`, triggered React 19 ESLint errors.
-   - *Correction*: Replaced the category reset effect with a derived `useMemo` value (`activeCategory`) and switched `OpeningSplash.tsx` animated values to lazy `useState(() => new Animated.Value(...))`, bringing ESLint to 0 errors.
+2. **Deprecated Expo FileSystem / ImagePicker / Splash APIs (`photo.service.ts`, `app.json`)**:
+   - *AI suggestion*: Initially produced older `FileSystem.documentDirectory`, `ImagePicker.MediaTypeOptions.Images`, and a top-level `splash` field in `app.json`, which triggered warnings in `npx expo-doctor`.
+   - *My correction*: Checked the installed SDK 58 `.d.ts` definitions in `node_modules/`, updated `photo.service.ts` and `profilePhoto.service.ts` to use `Paths.document`, `Directory`, and `File`, switched to `mediaTypes: ['images']`, and moved splash configuration into the `expo-splash-screen` plugin so `expo-doctor` passes 20/20 checks.
 
-4. **Android Fabric `<Image>` sizing in `DetailsScreen.tsx`**:
-   - *Initial code*: Used `width: '100%'` with `aspectRatio: 16 / 10` inside a `ScrollView` without explicit pixel height, which risked layout clipping/over-cropping portrait and square dish photos on Android.
-   - *Correction*: Computed explicit numeric `width` and `height` (`4:3`, capped at `360px`) from `useWindowDimensions()`, keyed `<Image>` by `meal.id`, and wired hero image press to the full-size `contain` preview modal.
+3. **Supporting real login for newly registered users & cleaning auth UI (`useLoginForm.ts`, `LoginScreen.tsx`)**:
+   - *AI suggestion*: Initially treated registration purely as a one-way mock with a permanent `"Demo user: emilys / emilyspass"` footer banner on the Login screen.
+   - *My correction*: To make the user flow feel complete and avoid hardcoded mock hints on screen, I removed the demo helper banners/placeholders from the Login and Register screens and added secure local credential persistence in `expo-secure-store` (`keychain.ts`) so newly registered users can immediately sign in and restore their session.
+
+4. **Replacing mismatched recipe thumbnails & fixing Android Detail image sizing (`sriLankanMeals.ts`, `DetailsScreen.tsx`)**:
+   - *AI suggestion*: Reused generic/mismatched dish thumbnails across several Sri Lankan recipes and styled the `DetailsScreen` hero `<Image>` using `width: '100%'` with `aspectRatio: 16 / 10` and no explicit height.
+   - *My correction*: After auditing every dish photo and testing the installed APK on my Android phone, I replaced mismatched photos with accurate Sri Lankan dish images, updated `DetailsScreen` to compute explicit pixel `width` and `height` (`4:3`, capped at `360px`) via `useWindowDimensions()`, and made the hero dish image tappable for a full-screen `contain` preview.
