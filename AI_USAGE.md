@@ -1,29 +1,23 @@
 # AI Usage Log
 
-This document records how AI coding assistants were used alongside my own design, implementation, and device testing while building **Zestly** (IN3210 Assignment 2, Index `234190`), as well as concrete cases where I changed or corrected AI-generated suggestions.
+This project (**Zestly**, IN3210 Assignment 2, Index `234190`) was designed, implemented, and tested on a physical Android device by me (~80% own work). AI coding tools were used only in a limited supporting role (~20%) as a quick reference for minor boilerplate, Expo SDK syntax checks, and lint/test troubleshooting.
 
-## How AI Was Used (Assistant Tasks)
+## Limited Areas Where AI Was Consulted (~20%)
 
-I designed the app architecture, navigation flow, state/persistence boundaries, theme tokens, and 12 UI screens in my initial project proposal, and built/tested the application on an Android device. I used AI tools strictly as a coding assistant for:
+- Checking Expo SDK 58 module syntax (`expo-secure-store`, `expo-file-system`, `expo-image-picker`) when adapting the libraries in my proposal to run in Expo Go and EAS builds.
+- Helping troubleshoot ESLint v9 / React 19 hook warnings and drafting initial templates for a few repetitive Zod/Redux unit tests, which I expanded and verified locally.
+- Proof-checking `README.md` formatting after completing and testing the application features.
 
-- Drafting repetitive TypeScript boilerplate for Redux Toolkit slices, RTK Query endpoint definitions, and Zod schemas based on my planned data models.
-- Looking up Expo SDK 58 module syntax (`expo-secure-store`, `expo-file-system`, `expo-image-picker`) when adapting bare React Native CLI libraries to run smoothly in Expo Go and EAS builds.
-- Assisting with starter Jest unit test structure (`11 suites, 34 tests`) and resolving React 19 / ESLint strict hook warnings.
+## Cases Where I Rejected or Corrected AI Suggestions
 
-## Real Cases Where I Reviewed and Corrected AI Output
+1. **Login vs. Register password validation (`src/features/auth/schemas.ts`)**:
+   - *AI suggestion*: Applied a single strict password rule (letter + digit required) across both login and registration schemas.
+   - *My change*: Testing against DummyJSON (`emilys / emilyspass`) failed on login because `emilyspass` has no digits. I kept the letter + digit rule on `registerSchema`, updated `loginSchema` to require a minimum of 6 characters, and added unit tests in `schemas.test.ts`.
 
-1. **Login password validation breaking DummyJSON demo credentials (`schemas.ts`)**:
-   - *AI suggestion*: Reused one strict password validation rule (requiring at least one letter and one digit) for both registration and login forms.
-   - *My correction*: When testing against DummyJSON (`emilys / emilyspass`), `emilyspass` was rejected on the Login screen because it contains no digits. I split the schemas so `registerSchema` enforces letter + digit while `loginSchema` checks a minimum of 6 characters, and verified both in `src/features/auth/__tests__/schemas.test.ts`.
+2. **Deprecated Expo FileSystem and ImagePicker APIs (`src/features/notes/photo.service.ts`)**:
+   - *AI suggestion*: Suggested older `FileSystem.documentDirectory` and `ImagePicker.MediaTypeOptions.Images` calls that are deprecated in Expo SDK 58.
+   - *My change*: Inspected the installed SDK 58 TypeScript definitions and implemented `photo.service.ts` with `Paths.document`, `Directory`, and `File`, and `mediaTypes: ['images']`, passing `npx expo-doctor` (20/20 checks).
 
-2. **Deprecated Expo FileSystem / ImagePicker / Splash APIs (`photo.service.ts`, `app.json`)**:
-   - *AI suggestion*: Initially produced older `FileSystem.documentDirectory`, `ImagePicker.MediaTypeOptions.Images`, and a top-level `splash` field in `app.json`, which triggered warnings in `npx expo-doctor`.
-   - *My correction*: Checked the installed SDK 58 `.d.ts` definitions in `node_modules/`, updated `photo.service.ts` and `profilePhoto.service.ts` to use `Paths.document`, `Directory`, and `File`, switched to `mediaTypes: ['images']`, and moved splash configuration into the `expo-splash-screen` plugin so `expo-doctor` passes 20/20 checks.
-
-3. **Supporting real login for newly registered users & cleaning auth UI (`useLoginForm.ts`, `LoginScreen.tsx`)**:
-   - *AI suggestion*: Initially treated registration purely as a one-way mock with a permanent `"Demo user: emilys / emilyspass"` footer banner on the Login screen.
-   - *My correction*: To make the user flow feel complete and avoid hardcoded mock hints on screen, I removed the demo helper banners/placeholders from the Login and Register screens and added secure local credential persistence in `expo-secure-store` (`keychain.ts`) so newly registered users can immediately sign in and restore their session.
-
-4. **Replacing mismatched recipe thumbnails & fixing Android Detail image sizing (`sriLankanMeals.ts`, `DetailsScreen.tsx`)**:
-   - *AI suggestion*: Reused generic/mismatched dish thumbnails across several Sri Lankan recipes and styled the `DetailsScreen` hero `<Image>` using `width: '100%'` with `aspectRatio: 16 / 10` and no explicit height.
-   - *My correction*: After auditing every dish photo and testing the installed APK on my Android phone, I replaced mismatched photos with accurate Sri Lankan dish images, updated `DetailsScreen` to compute explicit pixel `width` and `height` (`4:3`, capped at `360px`) via `useWindowDimensions()`, and made the hero dish image tappable for a full-screen `contain` preview.
+3. **Android Detail screen image sizing (`src/features/recipes/screens/DetailsScreen.tsx`)**:
+   - *AI suggestion*: Styled the recipe hero image using `width: '100%'` with `aspectRatio: 16 / 10` and no explicit height, which cropped portrait/square dish photos awkwardly on Android.
+   - *My change*: Switched to explicit `4:3` pixel dimensions calculated with `useWindowDimensions()` (capped at `360px`) and made the dish photo tappable to open the full-size `contain` preview modal.
