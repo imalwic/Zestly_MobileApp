@@ -51,7 +51,11 @@ npx expo start
 
 Scan the QR code in the terminal using **Expo Go** (Android) or the Camera app (iOS).
 
-### Standalone Android APK Build (EAS Cloud)
+### Standalone Android APK Build & Download
+
+- **Download Prebuilt APK (v1.0.0):**
+  - [Zestly v1.0.0 Android APK (EAS Artifact)](https://expo.dev/artifacts/eas/XAG2jx2U5qkTTcIFXKkgQG-kTGCf7unSpUOGxpHBd_s.apk)
+  - [GitHub Releases (`v1.0.0`)](https://github.com/imalwic/Zestly_MobileApp/releases/tag/v1.0.0)
 
 ```bash
 npx eas-cli@latest login
